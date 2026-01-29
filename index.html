@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Makanan Resposive!</title>
+    <link rel="stylesheet" href="SRC/output.css" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+<body>
+    <!-- mobile menu -->
+    <div id="mobilemenu"
+        class="bg-black text-white h-screen w-full fixed hidden flex flex-col justify-center items-center text-2xl gap-y-3 "
+        onclick="closeMobileMenu()">
+        <a href="#home" class="hover:text-yellow-600">Home</a>
+        <a href="#about" class="hover:text-yellow-600">Abaut</a>
+        <a href="#product" class="hover:text-yellow-600">Product</a> <a href="#kontak" class="hover:text-yellow-600">Contak</a>
+     </div>
+    <!-- end mobilemenu -->
+
+    <!-- nav section -->
+    <div class="pt-3  fixed top-0 left-0 w-full bg-white z-50">
+        <div class="container mx-auto flex">
+            <div class="w-6/12 ps-2">
+                <h1 class="text-2xl pb-2 font-bold">☕ My <span
+                        class="text-2xl pb-2 font-bold text-yellow-600">Cafe</span></h1>
+            </div>
+            <div class="w-6/12 text-right">
+                <span class="pe-2 text-xl md:hidden" onclick="oppenMobileMenu()">&#9776;</span>
+                <div class="space-x-3 hidden md:block">
+                    <a href="#home"
+                        class="hover:text-yellow-600  font-bold hover:underline hover:  transition-colors duration-300">Home</a>
+                    <a href="#about"
+                        class="hover:text-yellow-600 font-bold hover:underline hover:  transition-colors duration-300">Abaut</a>
+                    <a href="#product "
+                        class="hover:text-yellow-600 font-bold hover:underline hover:  transition-colors duration-300">Product</a>
+                    <a href="#kontak"
+                        class="hover:text-yellow-600 font-bold hover:underline hover:  transition-colors duration-300">Contak</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end nav section -->
+
+    <!-- baner section -->
+    <div id="home"
+  class="bg-[url('https://asset.kompas.com/crops/s6tT7L5RZpNCJp-WiMhjx6WfNtc=/0x0:1000x667/1200x800/data/photo/2023/06/11/648558734e431.jpeg')] 
+  h-screen bg-cover bg-center">
+
+        <div class="bg-black/35 h-full flex justify-center items-center">
+            <div class="w-64 md:w-1/2 border-white space-y-3 flex flex-col">
+                <h1 class="text-white text-2xl text-center">My Cafe</h1>
+                <p class="text-white text-center md:hidden">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio,
+                    sequi.
+                </p>
+                <p class="text-white text-center hidden md:block">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum
+                    repellat sapiente esse iusto nobis suscipit nulla aspernatur
+                    deserunt officia perspiciatis.
+                </p>
+                <button class="bg-black/50 w-24 text-white rounded-lg text-sm p-2 ring-1 mx-auto pb-2">
+                    See Product
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- end banner section -->
+
+    <!--oppen/close section  -->
+    <div class="p3 ">
+        <div>
+            <h3 class="text-center text-2xl text-black mb-3 hidden md:block mt-3">
+                Come In
+            </h3>
+        </div>
+        <div class="flex flex-col md:flex-row items-center text-center gap-3 place-content-evenly">
+            <div class="text-black ">
+                <span class="block text-lg"> Open Order</span>
+                <span class="text-xl">09:00</span>
+            </div>
+            <div class="text-black pb-2">
+                <span class="block text-lg "> Close Order</span>
+                <span class="text-xl">21:00</span>
+            </div>
+        </div>
+    </div>
+    <!-- end oppenclose section-->
+
+    <!-- About us section -->
+    <div
+  id="about"
+  class="w-full bg-yellow-800 min-h-screen flex flex-col justify-start md:justify-center items-center gap-5 px-4 py-16"
+>
+  <h2 class="text-center text-2xl text-white h-auto">
+    About Us
+  </h2>
+
+  <div class="w-full md:w-1/2">
+    <p class="py-1 text-center text-white">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus,
+      consectetur nemo. Aspernatur quis unde necessitatibus rerum vero ipsa
+      ex harum voluptas inventore facere, laudantium vel delectus amet
+      dolore minus itaque?
+    </p>
+
+    <p class="py-1 text-center text-sm text-white hidden md:block mt-2">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus,
+      consectetur nemo. Aspernatur quis unde necessitatibus rerum vero ipsa
+      ex harum voluptas inventore facere,?
+    </p>
+  </div>
+    </div>
+    <!-- end  About us section-->
+
+    <!-- Produk section -->
+    <div id="product" class="p-5 bg-slate-200 space-y-10">
+              <!-- Breakfast menu -->        
+        <div class="container mx-auto  items-center">
+            <div class="h-28 justify-center items-start">
+                <br> 
+                <h2 class=" text-center text-2xl pt-8 mb-5 py-1 pb-10">Breakfast menu</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 md:grid-cols-3">
+                <div class="w-full aspect-square">
+                    <img src="https://img.freepik.com/foto-gratis/sarapan-di-hari-valentine-telur-goreng-dan-roti-berbentuk-hati-dan-sayuran-segar_114579-85492.jpg?semt=ais_hybrid&w=740&q=80"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://res.cloudinary.com/dk0z4ums3/image/upload/v1693185260/attached_image/7-pilihan-menu-sarapan-pagi-yang-sehat-lezat-dan-nikmat.jpg"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://www.frisianflag.com/storage/app/media/uploaded-files/bubur-sumsum.jpg" alt=""
+                        class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://assets.unileversolutions.com/v1/35604439.jpg" alt=""
+                        class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://ik.imagekit.io/waters2021/sehataqua/storage/images/5ef9ed3a9089a1589e6734f3/artikel-rework/1__Bubur_Ayam.jpg?tr=q-80,w-1280,f-webp"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://ik.imagekit.io/waters2021/sehataqua/storage/images/5ef9ed3a9089a1589e6734f3/artikel-rework/5__Nasi_Kuning.jpg?tr=q-80,w-1280,f-webp"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your breakfast menu.</p>
+                </div>
+            </div>
+        </div>
+        <hr class="h-1 bg-yellow-700">
+        <div class="container mx-auto ">
+            <!-- Lunch menu  -->
+            <h2 class="text-center text-2xl mb-5">Lunch menu</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 md:grid-cols-3">
+
+                <div class="w-full aspect-square">
+                    <img src="https://shopee.co.id/inspirasi-shopee/wp-content/uploads/2024/11/IMG_3088.webp" alt=""
+                        class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://akcdn.detik.net.id/visual/2024/07/04/ilustrasi-ayam-betutu_11.jpeg?w=720&q=90"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReZjTEh01k56Iy-_Sy76ddjV7mNZRQt7vsgA&s"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzeu02rxsIYKHPR8AHken5odA-nIMjBK8PCA&s"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://lh7-us.googleusercontent.com/fdbncKdaTETns6JDKxfKTMOqKqxKXJIMZkc-iRmoYqgUP-bpSL8D38ZzTOxbBLNthBRUmpoNP-4melBdNaHV29sPcA6eExPnzxu1n43M1WkVOAysPZRBYSSH6cK8MgJMF0i3atXEtm_Hv1jbHGDO_zA"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+                <div class="w-full aspect-square">
+                    <img src="https://unifam.com/wp-content/uploads/2024/09/resep-beef-teriyaki.webp" alt=""
+                        class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your lunch menu.</p>
+                </div>
+            </div>
+        </div>
+        <hr class="h-1 bg-yellow-700">
+        <div class="container mx-auto ">
+            <!-- Dining menu  -->
+            <h2 class="text-center text-2xl mb-5">Dinning menu</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 md:grid-cols-3">
+
+                <div class="w-full aspect-square">
+                    <img src="https://res.cloudinary.com/dk0z4ums3/image/upload/v1594099345/attached_image/ini-manfaat-konsumsi-kopi-hitam-dan-efek-sampingnya-untuk-kesehatan.jpg"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+                <div class="w-full aspect-square">
+                    <img src="https://img.freepik.com/foto-gratis/salmon-panggang-dengan-sayuran-segar_144627-18310.jpg"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+                <div class="w-full aspect-square">
+                    <img src="https://img.freepik.com/foto-gratis/pasta-carbonara-dengan-keju-parut_144627-18364.jpg"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+                <div class="w-full aspect-square">
+                    <img src="https://img.freepik.com/foto-gratis/pizza-keju-dan-daging-sapi_144627-18351.jpg" alt=""
+                        class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+                <div class="w-full aspect-square">
+                    <img src="https://img.freepik.com/foto-gratis/ayam-panggang-dengan-kentang-dan-sayuran_144627-18377.jpg"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+                <div class="w-full aspect-square">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdf_DKM2gNY8DsEZeb-ilWdwg_pOmMlCJ-PA&s"
+                        alt="" class="w-full h-full object-cover rounded-3xl" />
+                    <p class="text-center text-slate-500 my-3">Please select your dinning menu.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- end Produk section -->
+
+    <!-- contact us section -->
+    <div id="kontak" class="p-5 bg-amber-900">
+        <h2 class="text-center text-white text-2xl mb-8">Contac Us</h2>
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 min-h-64 overflow-y-auto">
+            <div>
+                <p class="text-justify text-white">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Reprehenderit cupiditate similique esse repellat quo, corporis nulla asperiores minima libero
+                    voluptate, illo natus deleniti animi odio neque nisi eligendi vel cum, ab officiis provident!
+                    Unde
+                    incidunt et, dolor nulla tenetur alias.</p>
+            </div>
+            <div class="bg-white p-5 rounded-lg">
+                <form action="a">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-5">
+                        <div>
+                            <label class="block" for="firstName">first Name</label>
+                            <input class="block bg-slate-300 w-full rounded-sm p-2" type="text">
+                        </div>
+                        <div>
+                            <label class="block" for="LastName">Last Name</label>
+                            <input class="block bg-slate-300 w-full rounded-sm p-2" type="text">
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <label class="block" for="Email">Email</label>
+                            <input class="block bg-slate-300 w-full rounded-sm p-2" type="text">
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <label class="block" for="Message">Messaage</label>
+                            <textarea name="" id="" class="bg-slate-200 w-full pl-2 "></textarea>
+                        </div>
+                    </div>
+                    <div class="mt-2">
+                        <div class=" flex justify-center">
+                            <button class="ring-2 py-1 px-3 bg-yellow-800 rounded-sm w-20 text-center text-white">
+                                Send
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- end contact us section -->
+
+        <script>
+            function oppenMobileMenu() {
+                document.getElementById('mobilemenu').classList.remove('hidden')
+                document.getElementById('mobilemenu').classList.add('flex')
+            }
+            function closeMobileMenu() {
+                document.getElementById('mobilemenu').classList.remove('flex')
+                document.getElementById('mobilemenu').classList.add('hidden')
+            }
+
+            </script>
+            
+            
+            </body>
+            
+            </html>
+           
+       
+
+
